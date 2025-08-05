@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport"/>
+  <title>
+   The Daily Chronicle
+  </title>
+  <!-- Standard Favicons -->
+  <link href="https://upload.wikimedia.org/wikipedia/commons/6/65/Font_Awesome_5_solid_newspaper.svg" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="https://upload.wikimedia.org/wikipedia/commons/6/65/Font_Awesome_5_solid_newspaper.svg" rel="icon" sizes="16x16" type="image/png"/>
+  <link href="https://upload.wikimedia.org/wikipedia/commons/6/65/Font_Awesome_5_solid_newspaper.svg" rel="icon" type="image/png"/>
+  <link href="https://upload.wikimedia.org/wikipedia/commons/6/65/Font_Awesome_5_solid_newspaper.svg" rel="icon" sizes="32x32" type="image/png"/>
+  <link href="https://upload.wikimedia.org/wikipedia/commons/6/65/Font_Awesome_5_solid_newspaper.svg" rel="icon" sizes="16x16" type="image/png"/>
+  <!-- Apple Touch Icons -->
+  <link href="https://upload.wikimedia.org/wikipedia/commons/6/65/Font_Awesome_5_solid_newspaper.svg" rel="apple-touch-icon" sizes="180x180"/>
+  <link href="Files/180x180.jpg" rel="apple-touch-icon" sizes="180x180"/>
+  <!-- Optional local fallback -->
+  <!-- Android/Chrome Icon -->
+  <link href="https://upload.wikimedia.org/wikipedia/commons/6/65/Font_Awesome_5_solid_newspaper.svg" rel="icon" sizes="192x192" type="image/png"/>
+  <link href="Files/192x192.jpg" rel="icon" sizes="192x192" type="image/png"/>
+  <!-- Optional local fallback -->
+  <!-- Web App Manifest -->
+  <link href="manifest.json" rel="manifest"/>
+  <!-- iOS Meta Tags -->
+  <meta content="yes" name="apple-mobile-web-app-capable"/>
+  <meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+  <meta content="The Daily Chronicle" name="apple-mobile-web-app-title"/>
+  <!-- General Meta -->
+  <meta content="#ffffff" name="theme-color"/>
+  <!-- Description for Search Engines -->
+  <meta content="Hot News management cordially invites you to attend and bless our special occasion." name="description"/>
+  <meta content="nofollow, noindex, noarchive, noimageindex" name="robots"/>
+  <!-- Open Graph Metadata -->
+  <meta content="en_US" property="og:locale"/>
+  <meta content="article" property="og:type"/>
+  <meta content="Welcome to Hot News - The Daily Chronicle" property="og:title"/>
+  <meta content="Hot News management cordially invites you to attend and bless our special occasion." property="og:description"/>
+  <meta content="Files/" property="og:url"/>
+  <meta content="Hot News - The Daily Chronicle" property="og:site_name"/>
+  <meta content="https://images.unsplash.com/photo-1581093588401-5c4dc0546f97" property="og:image"/>
+  <meta content="https://images.unsplash.com/photo-1581093588401-5c4dc0546f97" property="og:image:secure_url"/>
+  <meta content="Hot News Display Image" property="og:image:alt"/>
+  <meta content="image/jpeg" property="og:image:type"/>
+  <meta content="1200" property="og:image:width"/>
+  <meta content="630" property="og:image:height"/>
+  <!-- Twitter Card Metadata -->
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="Hot News - The Daily Chronicle" name="twitter:title"/>
+  <meta content="Hot News management cordially invites you to attend and bless our special occasion." name="twitter:description"/>
+  <meta content="https://images.unsplash.com/photo-1581093588401-5c4dc0546f97" name="twitter:image"/>
+  <title>
+   The Daily Chronicle
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+  <style>
+   body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        .nav-link { transition: color 0.3s ease, border-bottom-color 0.3s ease; border-bottom: 2px solid transparent; }
+        .nav-link.active, .nav-link:hover { color: #ef4444; border-bottom-color: #ef4444; }
+        .card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+        .page { display: none; animation: fadeIn 0.5s ease-in-out; }
+        .page.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+ </head>
+ <body class="bg-gray-50">
+  <header class="bg-white shadow-md sticky top-0 z-50">
+   <div class="container mx-auto px-4">
+    <div class="flex justify-between items-center py-4">
+     <div class="flex items-center">
+      <svg class="h-8 w-8 text-red-600 mr-2" fill="none" stroke="currentColor" stroke-width="1.5" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+       <path d="M12 7.5h1.5m-1.5 3h1.5m-7.5 3h7.5m-7.5 3h7.5m3-9h3.375c.621 0 1.125.504 1.125 1.125V18a2.25 2.25 0 01-2.25 2.25M16.5 7.5V18a2.25 2.25 0 002.25 2.25M16.5 7.5V4.875c0-.621-.504-1.125-1.125-1.125H4.125C3.504 3.75 3 4.254 3 4.875V18a2.25 2.25 0 002.25 2.25h13.5M6 7.5h3v3H6v-3z" stroke-linecap="round" stroke-linejoin="round">
+       </path>
+      </svg>
+      <h1 class="text-2xl font-bold text-gray-800">
+       The Daily Chronicle
+      </h1>
+     </div>
+     <nav class="hidden md:flex items-center space-x-8">
+      <a class="nav-link text-gray-600 font-medium active" href="#home">
+       Home
+      </a>
+      <a class="nav-link text-gray-600 font-medium" href="#world">
+       World
+      </a>
+      <a class="nav-link text-gray-600 font-medium" href="#business">
+       Business
+      </a>
+      <a class="nav-link text-gray-600 font-medium" href="#tech">
+       Technology
+      </a>
+      <a class="nav-link text-gray-600 font-medium" href="#sports">
+       Sports
+      </a>
+     </nav>
+     <div class="flex items-center md:hidden">
+      <button class="text-gray-600" id="mobile-menu-button">
+       <svg class="w-6 h-6" fill="none" stroke="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M4 6h16M4 12h16m-7 6h7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+        </path>
+       </svg>
+      </button>
+     </div>
+    </div>
+    <div class="hidden md:hidden py-4" id="mobile-menu">
+     <a class="block nav-link text-gray-600 py-2 px-4" href="#home">
+      Home
+     </a>
+     <a class="block nav-link text-gray-600 py-2 px-4" href="#world">
+      World
+     </a>
+     <a class="block nav-link text-gray-600 py-2 px-4" href="#business">
+      Business
+     </a>
+     <a class="block nav-link text-gray-600 py-2 px-4" href="#tech">
+      Technology
+     </a>
+     <a class="block nav-link text-gray-600 py-2 px-4" href="#sports">
+      Sports
+     </a>
+    </div>
+   </div>
+  </header>
+  <main class="container mx-auto px-4 py-8">
+   <div class="page active" id="home">
+    <section class="mb-8" id="featured-article-section">
+     <div class="bg-white rounded-lg shadow-lg overflow-hidden md:flex">
+      <img alt="Featured Article" class="md:w-1/2 h-64 md:h-auto object-cover" id="featured-image" src="https://scontent.fpnh8-1.fna.fbcdn.net/v/t39.30808-6/528407322_122099059346967172_3179436095411447822_n.jpg?_nc_cat=103&amp;ccb=1-7&amp;_nc_sid=6ee11a&amp;_nc_eui2=AeGaD32nszE31FuInRljN945c26YUXGxPnpzbphRcbE-emdzwPHmcypuvCVF7XCqyE4maMZhgsRDyaKwNKb1ZYTR&amp;_nc_ohc=6TSYTYUipCIQ7kNvwHOiDvg&amp;_nc_oc=AdkMP9PTRQDACZXXffkXLmZ0wCyzy4aVyPoAq0MY2LA1MQdFIH6pS3BdHCE8RKzlDMI&amp;_nc_zt=23&amp;_nc_ht=scontent.fpnh8-1.fna&amp;_nc_gid=ztIShenY9ih7kVRjXylV5g&amp;oh=00_AfUjM4ulgUSeQdUDl8UgaxTtShwcNMgRqpOmj2p7g4_jug&amp;oe=6896958A"/>
+      <div class="p-6 md:w-1/2 flex flex-col justify-center">
+       <span class="text-red-600 font-semibold text-sm" id="featured-category">
+        HOUSE NEWS
+       </span>
+       <h2 class="text-3xl font-bold text-gray-800 my-2" id="featured-title">
+        HOUSE NEWS
+       </h2>
+       <p class="text-gray-600 mb-4" id="featured-description">
+        នេះជាwebsiteផ្លូវការរបស់HOUSE NEWS របស់ពួកយើង។ការផ្តល់ជូនពត៍មានទាន់ហេតុការណ៍ទូទៅនៅតាមបណ្តាលហ្វេសប៊ុកនិងតេឡេក្រាមនិងផ្តល់ជូនពត៍មានពិតប្រាកដតែប៉ុណ្ណោះមិនបំភៃការពិតឡើយ។
+សូមអានអត្ថបទខាងក្រោយ!
+       </p>
+       <a class="text-red-600 font-semibold hover:underline" href="https://t.me/Breakingnews12khmer" id="featured-link">
+        Read More →
+       </a>
+      </div>
+     </div>
+    </section>
+    <section>
+     <h3 class="text-2xl font-bold text-gray-800 mb-6 border-l-4 border-red-600 pl-4">
+      Latest News
+     </h3>
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="latest-news-grid">
+      <a class="card block bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300" href="article_02.html">
+       <img alt="The Daily Chronicle" class="w-full h-48 object-cover" src="https://scontent.fpnh8-1.fna.fbcdn.net/v/t39.30808-6/528383255_1389611282536878_5604151472533546875_n.jpg?_nc_cat=105&amp;ccb=1-7&amp;_nc_sid=833d8c&amp;_nc_eui2=AeG3VZ9z7N3dR1aHrKNm1qSL5yTELF840DnnJMQsXzjQOZlnadQqjqKw5Nl51O6ZkBiL-GeaLG6Po0hl41UFtu6M&amp;_nc_ohc=zK6Wb2Wb38wQ7kNvwENKb03&amp;_nc_oc=AdlKosnFPOmtyknzYbWw_DrE9RVpozf9kgkTdIn0MiH70QFjI7bTuy9WRA1eqgVtOfY&amp;_nc_zt=23&amp;_nc_ht=scontent.fpnh8-1.fna&amp;_nc_gid=B0PjAWO2TAi9G_DWrg_gJA&amp;oh=00_AfWAixkITF4CuBWRPGRu5Zsn6QqQ6HEuw80vkaA3DyOyBQ&amp;oe=689691EF"/>
+       <div class="p-6">
+        <span class="text-sm text-gray-500">
+         Latest News
+        </span>
+        <h4 class="font-bold text-lg my-2 text-gray-800">
+         The Daily Chronicle
+        </h4>
+        <p class="text-gray-600 text-sm">
+         ##ភាពគគ្លើនរបស់ថៃកាលពីព្រឹកមិញនឹងក្លាយទៅជាអន្ល.ង់.ក.ប់ខ្លួនឯងកាន់តែជ្រៅ ព្រោះកម្ពុជាបានកត់ត្រាទុកជាភស្តុតាងជូន(ច្បា.ប់)អន្តរជាតិស្រេចហើយ។
+        </p>
+       </div>
+      </a>
+     </div>
+    </section>
+   </div>
+   <div class="page" id="world">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-red-600 pl-4">
+     World News
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="world-news-grid">
+     <a class="card block bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300" href="article_02.html">
+      <img alt="The Daily Chronicle" class="w-full h-48 object-cover" src="https://scontent.fpnh8-1.fna.fbcdn.net/v/t39.30808-6/528383255_1389611282536878_5604151472533546875_n.jpg?_nc_cat=105&amp;ccb=1-7&amp;_nc_sid=833d8c&amp;_nc_eui2=AeG3VZ9z7N3dR1aHrKNm1qSL5yTELF840DnnJMQsXzjQOZlnadQqjqKw5Nl51O6ZkBiL-GeaLG6Po0hl41UFtu6M&amp;_nc_ohc=zK6Wb2Wb38wQ7kNvwENKb03&amp;_nc_oc=AdlKosnFPOmtyknzYbWw_DrE9RVpozf9kgkTdIn0MiH70QFjI7bTuy9WRA1eqgVtOfY&amp;_nc_zt=23&amp;_nc_ht=scontent.fpnh8-1.fna&amp;_nc_gid=B0PjAWO2TAi9G_DWrg_gJA&amp;oh=00_AfWAixkITF4CuBWRPGRu5Zsn6QqQ6HEuw80vkaA3DyOyBQ&amp;oe=689691EF"/>
+      <div class="p-6">
+       <span class="text-sm text-gray-500">
+        World
+       </span>
+       <h4 class="font-bold text-lg my-2 text-gray-800">
+        The Daily Chronicle
+       </h4>
+       <p class="text-gray-600 text-sm">
+        ##ភាពគគ្លើនរបស់ថៃកាលពីព្រឹកមិញនឹងក្លាយទៅជាអន្ល.ង់.ក.ប់ខ្លួនឯងកាន់តែជ្រៅ ព្រោះកម្ពុជាបានកត់ត្រាទុកជាភស្តុតាងជូន(ច្បា.ប់)អន្តរជាតិស្រេចហើយ។
+       </p>
+      </div>
+     </a>
+    </div>
+   </div>
+   <div class="page" id="business">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-red-600 pl-4">
+     Business &amp; Finance
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="business-news-grid">
+    </div>
+   </div>
+   <div class="page" id="tech">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-red-600 pl-4">
+     Technology
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="tech-news-grid">
+    </div>
+   </div>
+   <div class="page" id="sports">
+    <h2 class="text-3xl font-bold text-gray-800 mb-6 border-l-4 border-red-600 pl-4">
+     Sports
+    </h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="sports-news-grid">
+    </div>
+   </div>
+  </main>
+  <footer class="bg-gray-800 text-white mt-12">
+   <div class="container mx-auto px-4 py-8">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+     <div>
+      <h3 class="text-lg font-bold mb-4">
+       The Daily Chronicle
+      </h3>
+      <p class="text-gray-400 text-sm">
+       Your trusted source for news and analysis from around the world.
+      </p>
+     </div>
+     <div>
+      <h3 class="text-lg font-semibold mb-4">
+       Sections
+      </h3>
+      <ul class="space-y-2">
+       <li>
+        <a class="nav-link text-gray-400 hover:text-white text-sm" href="#home">
+         Home
+        </a>
+       </li>
+       <li>
+        <a class="nav-link text-gray-400 hover:text-white text-sm" href="#world">
+         World
+        </a>
+       </li>
+       <li>
+        <a class="nav-link text-gray-400 hover:text-white text-sm" href="#business">
+         Business
+        </a>
+       </li>
+       <li>
+        <a class="nav-link text-gray-400 hover:text-white text-sm" href="#tech">
+         Technology
+        </a>
+       </li>
+       <li>
+        <a class="nav-link text-gray-400 hover:text-white text-sm" href="#sports">
+         Sports
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h3 class="text-lg font-semibold mb-4">
+       About Us
+      </h3>
+      <ul class="space-y-2">
+       <li>
+        <a class="text-gray-400 hover:text-white text-sm" href="#">
+         Our Mission
+        </a>
+       </li>
+       <li>
+        <a class="text-gray-400 hover:text-white text-sm" href="#">
+         Contact
+        </a>
+       </li>
+       <li>
+        <a class="text-gray-400 hover:text-white text-sm" href="#">
+         Privacy Policy
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h3 class="text-lg font-semibold mb-4">
+       Follow Us
+      </h3>
+      <div class="flex space-x-4">
+       <a class="text-gray-400 hover:text-white" href="#">
+        <svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24">
+         <path clip-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" fill-rule="evenodd">
+         </path>
+        </svg>
+       </a>
+       <a class="text-gray-400 hover:text-white" href="#">
+        <svg aria-hidden="true" class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24">
+         <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84">
+         </path>
+        </svg>
+       </a>
+      </div>
+     </div>
+    </div>
+    <div class="mt-8 border-t border-gray-700 pt-4 text-center text-gray-500 text-sm">
+     © 2025 The Daily Chronicle. All Rights Reserved.
+    </div>
+   </div>
+  </footer>
+  <script>
+   document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const pages = document.querySelectorAll('.page');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+
+            function showPage(pageId) {
+                pages.forEach(p => p.classList.remove('active'));
+                const targetPage = document.getElementById(pageId);
+                if (targetPage) targetPage.classList.add('active');
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === `#${pageId}`) {
+                        link.classList.add('active');
+                    }
+                });
+                window.scrollTo(0, 0);
+            }
+
+            function handleNavLinkClick(event) {
+                event.preventDefault();
+                const pageId = this.getAttribute('href').substring(1);
+                showPage(pageId);
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            }
+
+            document.querySelectorAll('a.nav-link').forEach(link => {
+                link.addEventListener('click', handleNavLinkClick);
+            });
+            
+            mobileMenuButton.addEventListener('click', function() {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            const initialPageId = window.location.hash ? window.location.hash.substring(1) : 'home';
+            showPage(initialPageId);
+        });
+  </script>
+ </body>
+</html>
